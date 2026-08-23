@@ -1,0 +1,27 @@
+h1 {
+    font-size: 3em;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+}
+img{
+    width: 200px;
+}
+body{
+    background-color: aliceblue;
+}
+div{
+    background-color: rgb(204, 163, 253);
+}
+
+#title{
+    background-image: url("C:\Users\aditi\Documents\ICSSC\website\images");
+    background-position: center;
+    background-size:cover;
+    color:aliceblue;
+    background-color: rgb(1, 0, 3);
+}
+
+.social-icon{
+    height:75px;
+    width:75px;
+}
