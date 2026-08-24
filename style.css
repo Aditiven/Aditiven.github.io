@@ -1,5 +1,5 @@
 h1 {
-    font-size: 3em;
+    font-size: 7em;
     font-family:Georgia, 'Times New Roman', Times, serif;
     
 }
@@ -9,19 +9,38 @@ img{
 body{
     background-color: aliceblue;
 }
-div{
-    background-color: rgb(204, 163, 253);
-}
 
+.description{
+    font-size:20px;
+    margin-left: 15%;
+    margin-right:15%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
 #title{
-    background-image: url("C:\Users\aditi\Documents\ICSSC\website\images");
+    margin:0;
+    background-image: url("images/background.jpg");
     background-position: center;
     background-size:cover;
     color:aliceblue;
     background-color: rgb(1, 0, 3);
+    height: 500px;
+    display:flex;
+    align-items:first baseline;
+    justify-content:center;
+    text-align: center;
 }
 
 .social-icon{
     height:75px;
     width:75px;
+}
+
+#social{
+    display:flex;
+    justify-content: center;
+    font-size:60px;
+}
+
+#research{
+    margin-right: 50%;
 }
