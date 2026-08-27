@@ -6,14 +6,99 @@
         <meta charset="ut-8">
         <link rel="stylesheet" href="style.css">
     </head>
-    <div>
-        <h2> Projects </h2>
-        <h4>Phase Amplitude Coupling to predict seizure length </h4>
-        <p id="research">As an undergraduate student in the Laboratory of Translational and Computational Neuroscience at UC Irvine, I executed a project to study whether phase amplitude coupling strength could correlate to the length of a seizure, given that higher coupling generally indicates seizure onset. Using publicly available pediatric EEG data from the Children's Hospital of Boston, I computed Modulation Index (MI), Mean Vector Length (MVL), and Phase Locking Values (PLV) for the preictal period of over 100 seizures, and presented my findings at the end of the year.
-         <a href="https://github.com/Aditiven/Aditiven/blob/main/Preictal_PAC.m"> Github link to code </a> </p>
-        <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-06-26 043050.png" alt="PCB design made for Chem-E-Car" 
-        style="
-        border:solid;
-        padding:20px,20px;">
+    <body>
+        <div id="projects"> 
+            <h2 style="position:absolute;top:0;right:15px;"> <a href="index.html" style="text-decoration: none; color:aliceblue">Home</a>  </h2>
+            <h1 > Projects </h1>
         </div>
+        <div class="blue">
+        <div id="one">
+            <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQ_wNsxXle1bcIDONUae0SCyjh82H5nbO0FMt8Vqf5yvfOWuadlf-FvNqvIdBBuIJcrChvFt-WZ8Y10/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="800px" height="auto" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+            <div>
+                <h4>Phase Amplitude Coupling to predict seizure length </h4>
+                <p>As an undergraduate student in the Laboratory of Translational and Computational Neuroscience at UC Irvine, I executed a project to study whether phase amplitude coupling strength could correlate to the length of a seizure, given that higher coupling generally indicates seizure onset. Using publicly available pediatric EEG data from the Children's Hospital of Boston, I computed Modulation Index (MI), Mean Vector Length (MVL), and Phase Locking Values (PLV) for the preictal period of over 100 seizures, and presented my findings at the end of the year.
+                <a href="https://github.com/Aditiven/Aditiven/blob/main/Preictal_PAC.m"> Github link to code </a> </p>
+            </div>
+        </div>
+        </div>
+        <div class="red">
+        <div id="two">            
+            <div>
+                <h4> Chem-E-Car </h4>
+                    <p>Chem-E-Car is a national competition by the American Institute of Chemical Engineers (AIChE), in which teams compete to design a car powered by chemical reactions that can move a specified distance given on the day of competition. For the 2025-2026 year, I spent the first half learning PCB design and creating custom footprints for new parts and initial PCB designs by modifying the previous year's schematic for the new season. In the beginning of 2026, when competition season truly began, I switched to working with new members on writing the code on the Arduino interface to control the car's movement based on the conductivity readings measured. The car's stopping mechanism works by detecting when the conductivity of a chemical reaction goes beyond an experimentally determined threshold (the quantity of reactants used is altered based on how far the car needs to go), at which point the code is set to stop the car.
+                    <a href="https://github.com/Aditiven/Chem-E-Car/blob/Conductivity/XiCode_2026_V2.ino">Github link to code</a> </p>
+            </div>
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-06-26 043050.png" alt="PCB design made for Chem-E-Car" style="width:400px;">
+        </div>
+        </div>
+        <div class="blue">
+        <div id="one">   
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-07-20 193736.png" alt="555 Blinker PCB" style="width:400px;height:auto;">
+            <div>
+                <h4> 555 Blinker PCB Design </h4>
+                <p>Over the summer of 2026, I wanted to gain more practice with PCB design, to become comfortable going through the steps of designing a custom PCB by myself. As such, I designed a 555 Blinker PCB model, using a given schematic, with built-in footprint libraries available on KiCAD. Through this, I learned to create a ground plane, adjust trace widths, use vias, and go from a schematic to a full board layout.</p>
+            </div>
+        </div>        
+        </div>
+        <div class="red">
+        <div id="two">      
+            <div>
+                <h4>RISC-V Single Cycle Processor</h4>
+                <p>As an introduction to Verilog, one of my first projects was to create a standard RISC-V Single Cycle Processor using Xilinx Vivado. This consisted of making modules for each component of the processor, including a datapath, controller, and ALUController modules, that are integrated together as shown in the corresponding diagram. I also created testbenches to verify each module's behavior, as well as ensure the final processor functions as intended, with results shown in the top image on the right. Being my first time using Verilog, this project allowed me to learn the basics of how HDL works, including the three main description types, port association, using nets and register data types, to the steps of how of processor functions.</p>
+            </div>
+            <div>
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-03-11 210330.png">
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-03-13 073738.png">
+            </div>
+        </div>
+        </div>
+        <div class="blue">
+        <div id="one">
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\lung cancer_BME 295.gif">
+            <div>
+                <h4>X Chromosome Methylation in Lung Cancer</h4>
+                <p>The purpose of this project is to visualize the changes in methylation in lung tumor tissue, compared to normal lung tissue (for males and females) on the first 10 million base pairs of the X chromosome, using the R programming language and data from BigQuery. The animation shown on the left displays these changes for both tumorous tissue and normal tissue for each gender, created with the ggplot and gganimate libraries. Being one of my first projects in R, the process of creating this graphic allowed me to learn to work with large biomedical datasets, search for a desired subset of the data, and analyze the data to draw correlations, while developing technical skills using SQL and new tools within the R interface.</p>
+            </div>
+        </div>
+        </div>
+        <div class="red">
+        <div id="two">         
+            <div>
+                <h4>Lab On A Chip Microfluidic Device</h4>
+                <p>For this project, my team of 7 was tasked to design, fabricate, and program and lab on a chip device that can track fluorescein changes over time to detect dry eye disease. In this project, I got to work on putting together the electrical circuit and working on the code to detect the amount of fluorescein detected by the RGB sensor by tracking changes in the green color value the sensor detects. This was the first project I worked on incorporating an Arduino, and it was my first experience programming in C using the Arduino interface. Learning to use an Arduino was a new experience, but one that I really enjoyed, getting me interested in the field of embedded systems.</p>
+            </div>
+            <div>
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-08-25 180445.png" style="width:350px;height:350px;"> 
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-08-25 180527.png" style="width:350px;height:350px;">
+            </div>  
+        </div>
+        </div>
+        <div class="blue">
+        <div id="one">
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-08-25 175742.png">
+            <div>
+                <h4>Remote Controlled Rover</h4>
+                <p>For our Engineering 7A Intro to Engineering course, we were tasked to design and build a rover in groups of 6-7, that can traverse a given race course. In this project, I primarily worked on the CAD model, shown on the side, using SolidWorks. This was my first time working with SolidWorks, resulting in many learning experiences and challenges throughout the quarter. We also had to make changes to the design as we tested our manufactured product, such as moving the battery under the chassis to lower the center of mass of the rover. </p>
+            </div>
+        </div>
+        </div>
+        <div class="red">
+        <div id="two">
+            <div>
+                <h4>FIRST Robotics Competition Team 7447 </h4>
+                <p>This is the CAD model of the robot our team designed for the FIRST Robotics 2024 Competition, using Autodesk Fusion 360. As CAD lead for the 2024 season, I was responsible for communicating with the rest of the CAD subteam to assign tasks, and to collaborate with other subteams in designing the bot. This model took about 6 weeks to produce, with a core team of 3 people working on it, after which the mechanical and electrical subteams were able to begin building the bot using the CAD. We had to make a lot of changes throughout the design process, after talking to mentors and other team members, and the model pictured here is the final version of multiple iterations of testing and designs.</p>
+            </div>
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-08-25 175753.png">
+        </div>
+        </div>
+        <div class="blue">
+        <div id="one">
+            <img src="C:\Users\aditi\Documents\ICSSC\website\images\Screenshot 2026-08-25 175805.png">
+            <div>
+                <h4>Automated Guided Vehicle </h4>
+                <p>This was a team based project I completed in my Principles of Engineering class in my senior year of high school. This project tested our robotics skills, from designing a robot to perform a chosen task, to actually building and programming it to work. With a strict time constraint, this project challenged our team work skills, forcing us to quickly collaborate to finalize a design, and split up the work in building and coding the vehicle based on each member's strengths. I focused on coding the vehicle in the Python based VEXCode interface, using the programming lessons we did in the weeks leading up to the project, and after multiple iterations of code, was able to program a functioning vehicle that met the design specifications. This assignment also included a written report with prototype sketches and pseudocode to display our process in building the robot, challenging us to think like engineers and follow the design process. </p>
+            </div>
+        </div>
+        </div>
+    </body>
 </html>
